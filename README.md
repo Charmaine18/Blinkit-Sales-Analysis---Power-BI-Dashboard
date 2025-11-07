@@ -26,21 +26,8 @@ Interactive dashboard providing insights into sales patterns, customer preferenc
 - Power Query Editor
 - DAX (Data Analysis Expressions)
 
-## 🚀 Getting Started
 
-1. Clone the repository
-```bash
-git clone https://github.com/yourusername/blinkit-sales-analysis.git
-```
-
-2. Open `Blinkit_Analysis.pbix` in Power BI Desktop
-
-3. Refresh data to load latest information
-
-## 📸 Screenshots
-
-![Dashboard](belgiumcampusacza-my.sharepoint.com/:u:/g/personal/601395_student_belgiumcampus_ac_za/EUrzlPLk8oJCs5T7nzMPKocBmnEtDR_BL_rp0LGgMQ-UMg?e=nbNy75)
-## 💡 Skills Demonstrated
+ 💡 Skills Demonstrated
 
 - Data Modeling & Transformation
 - DAX Calculations
